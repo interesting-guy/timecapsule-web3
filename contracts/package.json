@@ -1,0 +1,16 @@
+{
+  "name": "timecapsule-contracts",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test": "node scripts/test.js",
+    "deploy": "node scripts/deploy.js baseSepolia",
+    "deploy:local": "node scripts/deploy.js localhost"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.26"
+  }
+}

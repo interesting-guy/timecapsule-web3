@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+contracts/node_modules/
+frontend/node_modules/
+
+# Environment — never commit private keys
+.env
+contracts/.env
+
+# Build artifacts
+frontend/dist/
+frontend/.vite/
+
+# Compiled contract artifacts (optional — uncomment to exclude)
+# contracts/artifacts/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

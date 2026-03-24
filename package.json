@@ -1,0 +1,13 @@
+{
+  "name": "timecapsule-web3",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup":              "npm i --prefix contracts && npm i --prefix frontend",
+    "compile":            "node contracts/scripts/compile.js",
+    "test":               "node contracts/scripts/test.js",
+    "deploy:testnet":     "node contracts/scripts/deploy.js baseSepolia",
+    "deploy:local":       "node contracts/scripts/deploy.js localhost",
+    "dev":                "npm run dev --prefix frontend"
+  }
+}
